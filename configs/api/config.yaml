@@ -1,0 +1,37 @@
+server:
+  host: 0.0.0.0
+  port: 8080
+
+cors:
+  origins:
+    - 'http://localhost:3000'
+    - 'http://localhost:8080'
+    - 'https://apikraken.example.com'
+  methods:
+    - GET
+    - POST
+    - PUT
+    - DELETE
+  headers:
+    - Content-Type
+    - Authorization
+    - X-API-Key
+  expose_headers:
+    - Link
+  allow_credentials: true
+
+auth:
+  jwt_secret: '${JWT_SECRET}'
+  jwt_expiry_hours: 24
+  api_key_header: 'X-API-Key'
+  api_key_secret: '${API_KEY_SECRET}'
+
+rate_limiting:
+  global_per_minute: 1000
+  endpoints:
+    /api/v1/scan:
+      per_minute: 100
+      burst: 20
+    /api/v1/report:
+      per_minute: 50
+      burst: 10

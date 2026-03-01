@@ -1,0 +1,13 @@
+log_level: info
+log_format: json
+
+worker_count: 5
+
+rate_limit:
+  default_per_minute: 60
+  burst: 10
+
+timeout:
+  default_seconds: 120
+
+output_directory: /var/log/apikraken

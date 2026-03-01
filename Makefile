@@ -1,5 +1,5 @@
 BINARY=kraken
-PKG=./cmd/kraken
+PKG=./apps/cli/cmd/kraken
 OUTPUT_DIR=./output
 
 .PHONY: all build test clean godtier install tools
