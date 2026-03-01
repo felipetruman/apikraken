@@ -1,0 +1,5 @@
+# Subdomains for recon-all testing
+# These are safe domains for testing
+
+httpbin.org
+postman-echo.com

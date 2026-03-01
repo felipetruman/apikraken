@@ -1,0 +1,6 @@
+# AI Hunting Test Targets
+# These are safe test targets for the hunt-llama command
+
+httpbin.org
+postman-echo.com
+jsonplaceholder.typicode.com

@@ -1,0 +1,97 @@
+# ===========================
+# ApiKraken .gitignore
+# ===========================
+
+# --- Go ---
+kraken
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+vendor/
+__debug_bin*
+*.coverprofile
+
+# --- Environment & Secrets ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+*.p12
+
+# --- Node / pnpm ---
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# --- Next.js (frontend) ---
+.next/
+out/
+
+# --- Expo / React Native (mobile) ---
+.expo/
+*.apk
+*.ipa
+ios/build/
+android/build/
+android/.gradle/
+android/app/build/
+
+# --- Turborepo ---
+.turbo/
+
+# --- Test output ---
+*.test
+*.out
+coverage.html
+coverage.out
+coverage/
+
+# --- Generated output ---
+output/
+nuclei-results/
+pocs/
+dist/
+build/
+
+# --- Data volumes (Docker) ---
+es-data/
+redis-data/
+prometheus-data/
+grafana-data/
+data/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Database (local) ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Cache & Temp ---
+.cache/
+tmp/
+temp/
+*.tmp
+
+# --- Local development ---
+dev/backups/
+dev/logs/
+dev/local-configs/*.local
