@@ -1,0 +1,17 @@
+queue:
+  type: redis
+  redis_connection: 'redis://localhost:6379/0'
+  queue_name: 'apikraken_jobs'
+
+job_concurrency: 5
+
+retry_policy:
+  max_attempts: 3
+  initial_delay_seconds: 60
+  backoff_multiplier: 2
+
+scan_timeouts:
+  shodan: 300 # 5 minutos
+  virustotal: 180 # 3 minutos
+  securitytrails: 120 # 2 minutos
+  default: 600 # 10 minutos
